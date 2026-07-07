@@ -1,0 +1,6 @@
+FAIL: report file exists
+  /app/report.json was not created
+FAIL: report is valid JSON object
+  [Errno 2] No such file or directory: '/app/report.json'
+FAIL: report content is exact
+  [Errno 2] No such file or directory: '/app/report.json'

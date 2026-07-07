@@ -1,0 +1,32 @@
+{
+  "results": {
+    "tool": {
+      "name": "custom-python-verifier"
+    },
+    "summary": {
+      "tests": 3,
+      "passed": 3,
+      "failed": 0,
+      "pending": 0,
+      "skipped": 0,
+      "other": 0
+    },
+    "tests": [
+      {
+        "name": "report file exists",
+        "status": "passed",
+        "duration": 4.7e-05
+      },
+      {
+        "name": "report is valid JSON object",
+        "status": "passed",
+        "duration": 0.000103
+      },
+      {
+        "name": "report content is exact",
+        "status": "passed",
+        "duration": 4.6e-05
+      }
+    ]
+  }
+}

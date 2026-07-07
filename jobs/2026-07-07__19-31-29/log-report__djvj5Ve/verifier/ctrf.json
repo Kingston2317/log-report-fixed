@@ -1,0 +1,38 @@
+{
+  "results": {
+    "tool": {
+      "name": "custom-python-verifier"
+    },
+    "summary": {
+      "tests": 3,
+      "passed": 0,
+      "failed": 3,
+      "pending": 0,
+      "skipped": 0,
+      "other": 0
+    },
+    "tests": [
+      {
+        "name": "report file exists",
+        "status": "failed",
+        "duration": 3.4e-05,
+        "message": "/app/report.json was not created",
+        "trace": "Traceback (most recent call last):\n  File \"/tests/test_outputs.py\", line 51, in run_test\n    func()\n  File \"/tests/test_outputs.py\", line 27, in assert_report_exists\n    assert REPORT_PATH.exists(), \"/app/report.json was not created\"\n           ^^^^^^^^^^^^^^^^^^^^\nAssertionError: /app/report.json was not created\n"
+      },
+      {
+        "name": "report is valid JSON object",
+        "status": "failed",
+        "duration": 2.3e-05,
+        "message": "[Errno 2] No such file or directory: '/app/report.json'",
+        "trace": "Traceback (most recent call last):\n  File \"/tests/test_outputs.py\", line 51, in run_test\n    func()\n  File \"/tests/test_outputs.py\", line 32, in assert_report_is_valid_json_object\n    report = load_report()\n             ^^^^^^^^^^^^^\n  File \"/tests/test_outputs.py\", line 22, in load_report\n    with REPORT_PATH.open(\"r\", encoding=\"utf-8\") as report_file:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/app/report.json'\n"
+      },
+      {
+        "name": "report content is exact",
+        "status": "failed",
+        "duration": 1.5e-05,
+        "message": "[Errno 2] No such file or directory: '/app/report.json'",
+        "trace": "Traceback (most recent call last):\n  File \"/tests/test_outputs.py\", line 51, in run_test\n    func()\n  File \"/tests/test_outputs.py\", line 37, in assert_report_matches_expected_content\n    report = load_report()\n             ^^^^^^^^^^^^^\n  File \"/tests/test_outputs.py\", line 22, in load_report\n    with REPORT_PATH.open(\"r\", encoding=\"utf-8\") as report_file:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/app/report.json'\n"
+      }
+    ]
+  }
+}
